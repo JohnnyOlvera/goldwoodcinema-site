@@ -3,131 +3,7 @@
 <html lang="en">
 <head>
 <!-- Goldwood Cinema: optional, consent-based analytics -->
-<script>
-(function () {
-  'use strict';
 
-  const measurementId = 'G-5DFJ3MBXSH';
-  const storageKey = 'goldwood_analytics_consent';
-
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = window.gtag || function () {
-    window.dataLayer.push(arguments);
-  };
-
-  window.gtag('consent', 'default', {
-    ad_storage: 'denied',
-    ad_user_data: 'denied',
-    ad_personalization: 'denied',
-    analytics_storage: 'denied'
-  });
-
-  let sessionChoice = null;
-
-  function readChoice() {
-    try {
-      return localStorage.getItem(storageKey) || sessionChoice;
-    } catch (error) {
-      return sessionChoice;
-    }
-  }
-
-  function saveChoice(choice) {
-    sessionChoice = choice;
-    try {
-      localStorage.setItem(storageKey, choice);
-    } catch (error) {
-      // The visitor's current-page choice still applies.
-    }
-  }
-
-  function clearAnalyticsCookies() {
-    try {
-      const host = location.hostname;
-      const root = host.replace(/^www\./, '');
-
-      document.cookie.split(';').forEach(function (cookie) {
-        const name = cookie.split('=')[0].trim();
-
-        if (name !== '_ga' && !name.startsWith('_ga_')) return;
-
-        document.cookie = name + '=; Max-Age=0; path=/; SameSite=Lax';
-        document.cookie = name + '=; Max-Age=0; path=/; domain=' + host + '; SameSite=Lax';
-        document.cookie = name + '=; Max-Age=0; path=/; domain=.' + root + '; SameSite=Lax';
-      });
-    } catch (error) {
-      // Browser cookie access may be restricted.
-    }
-  }
-
-  function loadAnalytics() {
-    if (window.goldwoodAnalyticsLoaded || window.goldwoodAnalyticsLoading) return;
-
-    window.goldwoodAnalyticsLoading = true;
-
-    const script = document.createElement('script');
-    script.async = true;
-    script.src = 'https://www.googletagmanager.com/gtag/js?id=' +
-      encodeURIComponent(measurementId);
-
-    script.onload = function () {
-      window.gtag('js', new Date());
-      window.gtag('config', measurementId);
-      window.goldwoodAnalyticsLoaded = true;
-      window.goldwoodAnalyticsLoading = false;
-    };
-
-    script.onerror = function () {
-      window.goldwoodAnalyticsLoading = false;
-    };
-
-    document.head.appendChild(script);
-  }
-
-  function updateConsent(value) {
-    window.gtag('consent', 'update', {
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied',
-      analytics_storage: value
-    });
-  }
-
-  window.GoldwoodConsent = {
-    getChoice: readChoice,
-
-    isGranted: function () {
-      return readChoice() === 'granted';
-    },
-
-    grant: function () {
-      saveChoice('granted');
-      updateConsent('granted');
-      loadAnalytics();
-    },
-
-    deny: function () {
-      const wasLoaded = !!(
-        window.goldwoodAnalyticsLoaded ||
-        window.goldwoodAnalyticsLoading
-      );
-
-      saveChoice('denied');
-      updateConsent('denied');
-      clearAnalyticsCookies();
-
-      if (wasLoaded) {
-        location.reload();
-      }
-    }
-  };
-
-  if (readChoice() === 'granted') {
-    updateConsent('granted');
-    loadAnalytics();
-  }
-})();
-</script>
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -1313,13 +1189,7 @@ section{padding:118px 0;position:relative}
           </a>
         </li>
         <li><a href="/privacy">Privacy</a></li>
-        <li>
-          <button class="cookie-settings-link"
-                  type="button"
-                  data-cookie-settings>
-            Cookie Settings
-          </button>
-        </li>
+        
         <li><a href="mailto:johnny@goldwoodcinema.com">Email</a></li>
       </ul>
     </nav>
@@ -1327,37 +1197,7 @@ section{padding:118px 0;position:relative}
 </footer>
 
 <!-- Analytics preferences -->
-<div class="cookie-consent"
-     id="cookieConsent"
-     role="region"
-     aria-label="Optional analytics preferences"
-     hidden>
-  <div class="cookie-consent-inner">
-    <div>
-      <h2>Optional analytics</h2>
-      <p>
-        Goldwood Cinema uses optional Google Analytics cookies
-        to understand website use and professional interest.
-        Analytics stays off unless you accept.
-        Read our <a href="/privacy">Privacy Policy</a>.
-      </p>
-    </div>
 
-    <div class="cookie-consent-actions">
-      <button class="cookie-consent-button"
-              id="rejectAnalytics"
-              type="button">
-        Reject optional cookies
-      </button>
-
-      <button class="cookie-consent-button accept"
-              id="acceptAnalytics"
-              type="button">
-        Accept analytics
-      </button>
-    </div>
-  </div>
-</div>
 
 <script>
 const menuToggle = document.getElementById('menuToggle');
@@ -1398,56 +1238,7 @@ if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
 }
 </script>
 
-<script>
-(function () {
-  'use strict';
 
-  const banner = document.getElementById('cookieConsent');
-  const accept = document.getElementById('acceptAnalytics');
-  const reject = document.getElementById('rejectAnalytics');
-  const settings = document.querySelectorAll('[data-cookie-settings]');
-
-  if (!banner || !window.GoldwoodConsent) return;
-
-  let returnFocusTo = null;
-
-  function show(trigger) {
-    returnFocusTo = trigger || null;
-    banner.hidden = false;
-    accept.focus();
-  }
-
-  function hide() {
-    banner.hidden = true;
-
-    if (returnFocusTo && typeof returnFocusTo.focus === 'function') {
-      returnFocusTo.focus();
-    }
-
-    returnFocusTo = null;
-  }
-
-  accept.addEventListener('click', function () {
-    window.GoldwoodConsent.grant();
-    hide();
-  });
-
-  reject.addEventListener('click', function () {
-    window.GoldwoodConsent.deny();
-    hide();
-  });
-
-  settings.forEach(function (button) {
-    button.addEventListener('click', function () {
-      show(button);
-    });
-  });
-
-  if (!window.GoldwoodConsent.getChoice()) {
-    show(null);
-  }
-})();
-</script>
 
 </body>
 </html>
