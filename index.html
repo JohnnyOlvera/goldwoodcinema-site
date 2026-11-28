@@ -288,7 +288,7 @@ dialog{width:min(970px,95vw);max-height:90vh;border:1px solid var(--gold);paddin
 </main>
 <footer>
   <div class="container footer-grid"><div><a class="brand" href="#top"><strong>Goldwood Cinema</strong><small>Original Storytelling &amp; Production</small></a><p class="copyright">© 2026 Goldwood Cinema. All rights reserved.</p></div>
-    <nav aria-label="Footer navigation"><ul class="footer-links"><li><a href="#slate">Feature Films</a></li><li><a href="#series">TV &amp; Interactive</a></li><li><a href="#warren">Execution</a></li><li><a href="#approach">Operating Model</a></li><li><a href="#library">IP Library</a></li><li><a href="/commercial">Commercial</a></li><li><a href="/international">International Partnerships</a></li><li><a href="/creator-partnerships">Creator Partnerships</a></li><li><a href="/development">Development</a></li><li><a href="/privacy">Privacy</a></li><li><button id="privacySettings" type="button">Cookie Settings</button></li><li><a href="mailto:johnny@goldwoodcinema.com">Email</a></li></ul></nav>
+    <nav aria-label="Footer navigation"><ul class="footer-links"><li><a href="#slate">Feature Films</a></li><li><a href="#series">TV &amp; Interactive</a></li><li><a href="#warren">Execution</a></li><li><a href="#approach">Operating Model</a></li><li><a href="#library">IP Library</a></li><li><a href="/commercial">Commercial</a></li><li><a href="/international">International Partnerships</a></li><li><a href="/creator-partnerships">Creator Partnerships</a></li><li><a href="/development">Development</a></li><li><a href="/privacy">Privacy</a></li><li><a href="mailto:johnny@goldwoodcinema.com">Email</a></li></ul></nav>
   </div>
 </footer>
 <dialog id="projectDialog" aria-labelledby="dialogTitle">
@@ -296,7 +296,7 @@ dialog{width:min(970px,95vw);max-height:90vh;border:1px solid var(--gold);paddin
   <div class="dialog-inner"><img id="dialogImage" alt=""><div class="dialog-copy"><p class="kicker" id="dialogMeta"></p><h2 id="dialogTitle"></h2><p id="dialogDescription"></p><div class="actions"><a class="btn primary" id="requestMaterials" href="mailto:johnny@goldwoodcinema.com">Request Materials</a><button class="btn" id="dialogTrailer" type="button" hidden>Watch Trailer</button></div></div></div>
 </dialog>
 <dialog id="videoDialog" aria-label="Video trailer"><button class="close" id="videoClose" type="button">Close</button><div class="video-frame"><iframe id="videoFrame" title="Goldwood Cinema trailer" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div></dialog>
-<aside class="consent" id="cookieBanner" aria-labelledby="consentTitle" hidden><h3 id="consentTitle">Your Privacy Matters</h3><p>Goldwood Cinema uses optional website analytics to understand how visitors use this site. Analytics remain disabled unless you opt in. Read our <a class="gold" href="/privacy">Privacy Policy</a>.</p><div class="actions"><button class="btn primary" id="acceptCookies" type="button">Allow Analytics</button><button class="btn" id="declineCookies" type="button">Decline</button></div></aside>
+
 <script>
 (function(){
   'use strict';
@@ -323,21 +323,6 @@ dialog{width:min(970px,95vw);max-height:90vh;border:1px solid var(--gold);paddin
   video.addEventListener('close',()=>frame.removeAttribute('src'));
   [project,video].forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close();}));
 
-  // Analytics remains off until affirmative consent.
-  const key='goldwood_analytics_consent',id='G-5DFJ3MBXSH',banner=document.getElementById('cookieBanner');
-  let sessionChoice=null,loaded=false;
-  window.dataLayer=window.dataLayer||[];
-  window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};
-  window.gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
-  function choice(){try{return localStorage.getItem(key)||sessionChoice;}catch(e){return sessionChoice;}}
-  function save(v){sessionChoice=v;try{localStorage.setItem(key,v);}catch(e){}}
-  function load(){if(loaded)return;loaded=true;const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(id);s.onload=function(){window.gtag('js',new Date());window.gtag('config',id);};document.head.appendChild(s);}
-  function clearCookies(){try{const host=location.hostname,root=host.replace(/^www\./,'');document.cookie.split(';').forEach(x=>{const n=x.split('=')[0].trim();if(n==='_ga'||n.startsWith('_ga_'))['','; domain='+host,'; domain=.'+root].forEach(dom=>{document.cookie=n+'=; Max-Age=0; path=/; SameSite=Lax'+dom;});});}catch(e){}}
-  function set(v){save(v);window.gtag('consent','update',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:v});banner.hidden=true;if(v==='granted')load();else{clearCookies();if(loaded)location.reload();}}
-  document.getElementById('acceptCookies').addEventListener('click',()=>set('granted'));
-  document.getElementById('declineCookies').addEventListener('click',()=>set('denied'));
-  document.getElementById('privacySettings').addEventListener('click',()=>{banner.hidden=false;document.getElementById('acceptCookies').focus();});
-  if(choice()==='granted')set('granted');else if(!choice())banner.hidden=false;
 })();
 </script>
 </body>
