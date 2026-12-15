@@ -539,15 +539,15 @@ letter-spacing:1.2px;
 
 h1{font-size:clamp(2.8rem,6.2vw,6.6rem);letter-spacing:.04em;overflow-wrap:anywhere;line-height:.98}
 .hero-tagline{font-family:'Cinzel',serif;color:var(--gold2);font-size:clamp(1.15rem,2.3vw,1.8rem);margin-bottom:18px}
-.poster-wrap{width:min(100%,390px)}.poster{aspect-ratio:9/16;object-fit:contain}
+.poster-wrap{width:min(100%,390px);min-width:0}.poster{height:auto;max-width:100%;aspect-ratio:auto;object-fit:contain}
 :focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
 .skip{position:absolute;left:12px;top:8px;z-index:30;background:var(--gold2);color:#050505;padding:8px;transform:translateY(-150%)}.skip:focus{transform:none}
 section{scroll-margin-top:110px}
 .signe-watch{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:45px;align-items:center;margin-top:35px}
-.signe-watch img{width:min(100%,300px);margin:auto;display:block;border:1px solid var(--line)}
+.signe-watch img{width:100%;max-width:300px;min-width:0;height:auto;aspect-ratio:auto;object-fit:contain;margin:auto;display:block;border:1px solid var(--line)}
 .signe-watch details{margin-top:24px;border-block:1px solid var(--line);padding:14px 0}.signe-watch summary{cursor:pointer;color:var(--gold2);font-weight:700}.signe-watch details p{margin-top:12px;color:#d8d0c2}
 .signe-watch .button-group{margin-top:24px}.cta .button-group{justify-content:center}.related{margin-top:24px}.related a{text-decoration:underline;text-underline-offset:4px}
-@media(max-width:620px){.hero{min-height:auto;padding-top:155px}.nav{padding:12px 18px;gap:8px}.nav-links{font-size:.65rem;gap:12px;letter-spacing:.08em}section{padding:70px 20px}.signe-watch{grid-template-columns:1fr}.hero-subtitle{font-size:1.1rem}.poster-wrap{max-width:240px}.hero-inner{gap:45px}.proof-card{min-height:0}}
+@media(max-width:620px){.hero{min-height:auto;padding-top:155px}.nav{padding:12px 18px;gap:8px}.nav-links{font-size:.65rem;gap:12px;letter-spacing:.08em}section{padding:70px 20px}.signe-watch{grid-template-columns:minmax(0,1fr)}.hero-subtitle{font-size:1.1rem}.poster-wrap{max-width:240px}.hero-inner{gap:45px}.proof-card{min-height:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
