@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050505">
+<title>THE MAGNETAR | Production Case Study | Goldwood Cinema</title>
+<meta name="description" content="THE MAGNETAR is a 30-episode science-fiction action vertical series created and directed by Johnny Olvera. A Goldwood Cinema original produced in collaboration with HeyRuby Studio, now streaming on HeyRuby."><link rel="canonical" href="https://www.goldwoodcinema.com/the-magnetar">
+<meta property="og:type" content="video.tv_show"><meta property="og:title" content="THE MAGNETAR | Goldwood Cinema"><meta property="og:description" content="THE MAGNETAR is a 30-episode science-fiction action vertical series created and directed by Johnny Olvera. A Goldwood Cinema original produced in collaboration with HeyRuby Studio, now streaming on HeyRuby."><meta property="og:url" content="https://www.goldwoodcinema.com/the-magnetar"><meta property="og:image" content="https://www.goldwoodcinema.com/images/the-magnetar-poster.jpg"><meta property="og:image:alt" content="THE MAGNETAR official season one poster">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="THE MAGNETAR | Goldwood Cinema"><meta name="twitter:description" content="THE MAGNETAR is a 30-episode science-fiction action vertical series created and directed by Johnny Olvera. A Goldwood Cinema original produced in collaboration with HeyRuby Studio, now streaming on HeyRuby."><meta name="twitter:image" content="https://www.goldwoodcinema.com/images/the-magnetar-poster.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TVSeries","name":"THE MAGNETAR","url":"https://www.goldwoodcinema.com/the-magnetar","description":"THE MAGNETAR is a 30-episode science-fiction action vertical series created and directed by Johnny Olvera. A Goldwood Cinema original produced in collaboration with HeyRuby Studio, now streaming on HeyRuby.","image":"https://www.goldwoodcinema.com/images/the-magnetar-poster.jpg","genre":["Science Fiction","Action"],"director":{"@type":"Person","name":"Johnny Olvera","url":"https://www.johnnyolvera.com/"},"creator":{"@type":"Person","name":"Johnny Olvera"},"productionCompany":[{"@type":"Organization","name":"Goldwood Cinema","url":"https://www.goldwoodcinema.com/"},{"@type":"Organization","name":"HeyRuby Studio"}],"containsSeason":{"@type":"TVSeason","seasonNumber":1,"numberOfEpisodes":30},"sameAs":["https://www.imdb.com/title/tt52995150/","https://heyruby.tv/series/the-magnetar"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+--black:#050505;
+--charcoal:#0b0b0b;
+--panel:#111111;
+--panel2:#171717;
+--gold:#c9a45c;
+--gold2:#f1d28a;
+--cream:#f4efe4;
+--muted:#b8b0a4;
+--line:rgba(201,164,92,.28);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+html{scroll-behavior:smooth;}
+
+body{
+font-family:'Inter',sans-serif;
+background:
+radial-gradient(circle at top left, rgba(201,164,92,.12), transparent 28%),
+radial-gradient(circle at top right, rgba(255,255,255,.05), transparent 22%),
+linear-gradient(180deg,#050505 0%,#0b0b0b 45%,#050505 100%);
+color:var(--cream);
+line-height:1.7;
+}
+
+a{color:inherit;text-decoration:none;}
+
+.header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:20;
+background:rgba(5,5,5,.72);
+backdrop-filter:blur(14px);
+border-bottom:1px solid rgba(201,164,92,.18);
+}
+
+.nav{
+max-width:1220px;
+margin:auto;
+padding:18px 22px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+}
+
+.logo{
+font-family:'Cinzel',serif;
+letter-spacing:2px;
+font-size:.92rem;
+color:var(--gold2);
+}
+
+.nav-links{
+display:flex;
+gap:22px;
+font-size:.78rem;
+letter-spacing:1.6px;
+text-transform:uppercase;
+color:var(--muted);
+}
+
+.nav-links a:hover{color:var(--gold2);}
+
+.hero{
+min-height:100vh;
+padding:130px 22px 80px;
+display:flex;
+align-items:center;
+position:relative;
+overflow:hidden;
+}
+
+.hero:before{
+content:"";
+position:absolute;
+inset:0;
+background:
+linear-gradient(90deg,rgba(5,5,5,.96) 0%,rgba(5,5,5,.78) 42%,rgba(5,5,5,.28) 100%),
+url("https://www.goldwoodcinema.com/images/the-magnetar-poster.jpg");
+background-size:cover;
+background-position:center;
+filter:blur(2px) saturate(.72);
+opacity:.34;
+transform:scale(1.05);
+}
+
+.hero:after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(180deg,transparent 70%,#050505 100%);
+}
+
+.hero-inner{
+position:relative;
+z-index:2;
+max-width:1220px;
+margin:auto;
+width:100%;
+display:grid;
+grid-template-columns:.9fr 1.1fr;
+gap:70px;
+align-items:center;
+}
+
+.poster-wrap{
+position:relative;
+max-width:430px;
+justify-self:center;
+}
+
+.poster-wrap:before{
+content:"";
+position:absolute;
+inset:-18px;
+border:1px solid var(--line);
+border-radius:4px;
+}
+
+.poster-wrap:after{
+content:"";
+position:absolute;
+inset:-34px;
+background:radial-gradient(circle, rgba(201,164,92,.18), transparent 62%);
+z-index:-1;
+}
+
+.poster{
+width:100%;
+display:block;
+border:1px solid rgba(255,255,255,.18);
+box-shadow:0 40px 90px rgba(0,0,0,.85);
+}
+
+.eyebrow{
+text-transform:uppercase;
+letter-spacing:4px;
+font-size:.78rem;
+color:var(--gold2);
+margin-bottom:22px;
+}
+
+h1{
+font-family:'Cinzel',serif;
+font-size:clamp(4rem,8vw,8.8rem);
+line-height:.88;
+letter-spacing:5px;
+margin-bottom:28px;
+}
+
+.hero-subtitle{
+font-size:1.35rem;
+line-height:1.65;
+max-width:680px;
+color:#ddd5c7;
+margin-bottom:34px;
+}
+
+.meta-line{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+margin-bottom:30px;
+}
+
+.meta-line span{
+border:1px solid rgba(201,164,92,.28);
+color:var(--gold2);
+padding:8px 12px;
+font-size:.76rem;
+letter-spacing:1.4px;
+text-transform:uppercase;
+background:rgba(0,0,0,.35);
+}
+
+.laurels{
+font-family:'Cinzel',serif;
+display:inline-block;
+border-top:1px solid var(--line);
+border-bottom:1px solid var(--line);
+padding:14px 28px;
+margin-bottom:34px;
+color:var(--gold2);
+letter-spacing:1.6px;
+text-align:center;
+}
+
+.laurels small{
+display:block;
+font-family:'Inter',sans-serif;
+font-size:.68rem;
+letter-spacing:2.2px;
+text-transform:uppercase;
+color:var(--muted);
+margin-top:4px;
+}
+
+.button-group{
+display:flex;
+gap:14px;
+flex-wrap:wrap;
+}
+
+.btn{
+display:inline-block;
+padding:14px 22px;
+border-radius:2px;
+font-size:.78rem;
+letter-spacing:1.6px;
+text-transform:uppercase;
+font-weight:800;
+transition:.25s ease;
+}
+
+.btn-primary{
+background:linear-gradient(135deg,var(--gold2),var(--gold));
+color:#080808;
+}
+
+.btn-primary:hover{
+transform:translateY(-2px);
+box-shadow:0 16px 35px rgba(201,164,92,.22);
+}
+
+.btn-secondary{
+border:1px solid rgba(201,164,92,.42);
+color:var(--gold2);
+background:rgba(0,0,0,.22);
+}
+
+.btn-secondary:hover{
+background:rgba(201,164,92,.1);
+transform:translateY(-2px);
+}
+
+section{padding:110px 22px;}
+
+.container{
+max-width:1120px;
+margin:auto;
+}
+
+.section-kicker{
+font-size:.78rem;
+letter-spacing:3.5px;
+text-transform:uppercase;
+color:var(--gold2);
+margin-bottom:18px;
+}
+
+h2{
+font-family:'Cinzel',serif;
+font-size:clamp(2.2rem,4vw,4.1rem);
+line-height:1.05;
+letter-spacing:1px;
+margin-bottom:26px;
+}
+
+.lead{
+font-size:1.18rem;
+max-width:880px;
+color:#d8d0c2;
+}
+
+.split{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:55px;
+align-items:start;
+}
+
+.rule{
+height:1px;
+background:linear-gradient(90deg,transparent,var(--line),transparent);
+max-width:1120px;
+margin:auto;
+}
+
+.stat-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px;
+margin-top:45px;
+}
+
+.stat{
+background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));
+border:1px solid rgba(201,164,92,.18);
+padding:28px 22px;
+min-height:145px;
+}
+
+.stat strong{
+display:block;
+font-family:'Cinzel',serif;
+font-size:2.25rem;
+line-height:1;
+color:var(--gold2);
+margin-bottom:14px;
+}
+
+.stat span{
+font-size:.78rem;
+letter-spacing:1.6px;
+text-transform:uppercase;
+color:var(--muted);
+}
+
+.panel{
+background:linear-gradient(145deg,rgba(255,255,255,.06),rgba(255,255,255,.015));
+border:1px solid rgba(201,164,92,.2);
+padding:38px;
+box-shadow:0 30px 70px rgba(0,0,0,.28);
+}
+
+.panel h3{
+font-family:'Cinzel',serif;
+font-size:1.35rem;
+color:var(--gold2);
+margin-bottom:18px;
+}
+
+.panel p{color:#d5cdbf;}
+
+.snapshot{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px;
+margin-top:45px;
+}
+
+.snapshot-card{
+background:#101010;
+border:1px solid rgba(201,164,92,.18);
+padding:30px;
+}
+
+.snapshot-card h3{
+font-size:.78rem;
+letter-spacing:2.5px;
+text-transform:uppercase;
+color:var(--gold2);
+margin-bottom:18px;
+}
+
+.snapshot-card p{color:#d7cfc2;}
+
+.quote-section{
+background:
+linear-gradient(180deg,rgba(201,164,92,.06),rgba(0,0,0,0)),
+#080808;
+border-top:1px solid rgba(201,164,92,.16);
+border-bottom:1px solid rgba(201,164,92,.16);
+}
+
+.quote{
+font-family:'Cinzel',serif;
+font-size:clamp(2rem,4.5vw,4.4rem);
+line-height:1.12;
+max-width:1000px;
+color:var(--cream);
+}
+
+.quote span{
+display:block;
+font-family:'Inter',sans-serif;
+font-size:.85rem;
+letter-spacing:2.5px;
+text-transform:uppercase;
+color:var(--gold2);
+margin-top:30px;
+}
+
+.video-wrap{
+position:relative;
+padding-bottom:56.25%;
+height:0;
+overflow:hidden;
+border:1px solid rgba(201,164,92,.26);
+box-shadow:0 35px 80px rgba(0,0,0,.55);
+background:#000;
+margin-top:42px;
+}
+
+.video-wrap iframe{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+border:0;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px;
+margin-top:45px;
+}
+
+.gallery-card{
+min-height:220px;
+border:1px solid rgba(201,164,92,.18);
+background:
+linear-gradient(135deg,rgba(201,164,92,.10),rgba(255,255,255,.025)),
+#101010;
+display:flex;
+align-items:flex-end;
+padding:24px;
+}
+
+.gallery-card p{
+font-size:.82rem;
+letter-spacing:1.7px;
+text-transform:uppercase;
+color:var(--gold2);
+}
+
+.note{
+background:
+linear-gradient(135deg,rgba(201,164,92,.08),rgba(255,255,255,.02));
+border:1px solid rgba(201,164,92,.2);
+padding:48px;
+}
+
+.note p{
+font-size:1.12rem;
+color:#d8d0c2;
+margin-bottom:20px;
+}
+
+.signature{
+margin-top:30px;
+color:var(--gold2);
+font-family:'Cinzel',serif;
+font-size:1.15rem;
+}
+
+.signature span{
+display:block;
+font-family:'Inter',sans-serif;
+font-size:.75rem;
+letter-spacing:2px;
+text-transform:uppercase;
+color:var(--muted);
+margin-top:5px;
+}
+
+.proof-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px;
+margin-top:45px;
+}
+
+.proof-card{
+padding:30px;
+background:rgba(255,255,255,.035);
+border:1px solid rgba(201,164,92,.18);
+min-height:245px;
+position:relative;
+overflow:hidden;
+}
+
+.proof-card:before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:3px;
+background:linear-gradient(90deg,var(--gold),transparent);
+}
+
+.proof-card h3{
+font-family:'Cinzel',serif;
+font-size:1.2rem;
+color:var(--gold2);
+margin-bottom:16px;
+}
+
+.proof-card p{color:#d3cabd;}
+
+.cta{
+text-align:center;
+padding:130px 22px;
+background:
+radial-gradient(circle at center,rgba(201,164,92,.13),transparent 38%),
+#050505;
+}
+
+.cta p{
+max-width:760px;
+margin:0 auto 34px;
+color:#d7cfc2;
+}
+
+footer{
+border-top:1px solid rgba(201,164,92,.16);
+padding:44px 22px;
+text-align:center;
+color:rgba(244,239,228,.56);
+font-size:.85rem;
+letter-spacing:1.2px;
+}
+
+@media(max-width:1000px){
+.hero-inner,.split{grid-template-columns:1fr;}
+.poster-wrap{max-width:360px;}
+.stat-grid,.proof-grid{grid-template-columns:repeat(2,1fr);}
+.snapshot,.gallery{grid-template-columns:1fr;}
+}
+
+@media(max-width:620px){
+.nav{align-items:flex-start;flex-direction:column;}
+.nav-links{flex-wrap:wrap;gap:14px;}
+.hero{padding-top:170px;}
+.stat-grid,.proof-grid{grid-template-columns:1fr;}
+.poster-wrap{max-width:300px;}
+.btn{width:100%;text-align:center;}
+.note{padding:30px;}
+}
+
+
+h1{font-size:clamp(2.8rem,6.2vw,6.6rem);letter-spacing:.04em;overflow-wrap:anywhere;line-height:.98}
+.hero-tagline{font-family:'Cinzel',serif;color:var(--gold2);font-size:clamp(1.15rem,2.3vw,1.8rem);margin-bottom:18px}
+.poster-wrap{width:min(100%,390px)}.poster{aspect-ratio:9/16;object-fit:contain}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
+.skip{position:absolute;left:12px;top:8px;z-index:30;background:var(--gold2);color:#050505;padding:8px;transform:translateY(-150%)}.skip:focus{transform:none}
+section{scroll-margin-top:110px}
+.signe-watch{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:45px;align-items:center;margin-top:35px}
+.signe-watch img{width:min(100%,300px);margin:auto;display:block;border:1px solid var(--line)}
+.signe-watch details{margin-top:24px;border-block:1px solid var(--line);padding:14px 0}.signe-watch summary{cursor:pointer;color:var(--gold2);font-weight:700}.signe-watch details p{margin-top:12px;color:#d8d0c2}
+.signe-watch .button-group{margin-top:24px}.cta .button-group{justify-content:center}.related{margin-top:24px}.related a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:620px){.hero{min-height:auto;padding-top:155px}.nav{padding:12px 18px;gap:8px}.nav-links{font-size:.65rem;gap:12px;letter-spacing:.08em}section{padding:70px 20px}.signe-watch{grid-template-columns:1fr}.hero-subtitle{font-size:1.1rem}.poster-wrap{max-width:240px}.hero-inner{gap:45px}.proof-card{min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><nav class="nav" aria-label="Primary navigation"><a href="/" class="logo">Goldwood Cinema</a><div class="nav-links"><a href="/">Home</a><a href="/#philosophy">Philosophy</a><a href="/#produced">Produced Work</a><a href="/the-warren">THE WARREN</a></div></nav></header>
+<main id="main">
+<section class="hero"><div class="hero-inner">
+<div class="poster-wrap"><img src="https://www.goldwoodcinema.com/images/the-magnetar-poster.jpg" alt="THE MAGNETAR official season one poster" class="poster" width="1080" height="1920" fetchpriority="high"></div>
+<div><p class="eyebrow">A Goldwood Cinema Original Series</p><h1>THE<br>MAGNETAR</h1>
+<p class="hero-tagline">New Technology. Timeless Storytelling.</p>
+<p class="hero-subtitle">An original science-fiction action series created and directed by Johnny Olvera, produced in collaboration with HeyRuby Studio.</p>
+<div class="meta-line"><span>30 Episodes</span><span>Native 9:16</span><span>AI-Assisted Production</span></div>
+<div class="laurels">Season One<small>Now streaming on HeyRuby</small></div>
+<div class="button-group"><a class="btn btn-primary" href="https://heyruby.tv/series/the-magnetar" target="_blank" rel="noopener noreferrer">Watch on HeyRuby</a><a class="btn btn-secondary" href="https://youtu.be/t61-dy0xb2k" target="_blank" rel="noopener noreferrer">Watch Trailer</a><a class="btn btn-secondary" href="https://www.imdb.com/title/tt52995150/" target="_blank" rel="noopener noreferrer">View on IMDb</a></div></div></div></section>
+<section><div class="container"><p class="section-kicker">Proof of Execution</p><h2>From Original IP to Released Series</h2><p class="lead">Following intergalactic sheriff Astraea Tenet, THE MAGNETAR brings science-fiction action to a mobile-first format. Goldwood Cinema’s first original vertical series demonstrates the ability to develop a cinematic property, translate it into a new production workflow and deliver a completed season to a streaming audience.</p>
+<div class="stat-grid"><div class="stat"><strong>30</strong><span>Season One Episodes</span></div><div class="stat"><strong>9:16</strong><span>Native Vertical Format</span></div><div class="stat"><strong>01</strong><span>Completed Season</span></div><div class="stat"><strong>HeyRuby</strong><span>Streaming Release</span></div></div></div></section>
+<div class="rule"></div>
+<section><div class="container split"><div><p class="section-kicker">The Challenge</p><h2>Cinematic Scale in a New Format</h2><p class="lead">Science fiction demands a convincing world. Short-form serialized entertainment demands narrative economy. AI-assisted production introduces a different set of technical and creative constraints. THE MAGNETAR brings these challenges together in a single property.</p></div><div class="panel"><h3>The Assignment</h3><p>Develop a compelling original universe, sustain its characters and visual identity across 30 episodes, and design for the vertical screen rather than treating it as a cropped version of traditional cinema. Keep story and human creative judgment at the center of the process.</p></div></div></section>
+<section><div class="container"><p class="section-kicker">Creative Development</p><h2>Build the World. Sustain the Story.</h2><p class="lead">An intergalactic law-enforcement premise provides the foundation for an original science-fiction universe. The serialized format calls for a balance between individual episode momentum and a larger narrative experience.</p><div class="snapshot"><article class="snapshot-card"><h3>World Architecture</h3><p>A coherent science-fiction setting, visual identity and recurring characters.</p></article><article class="snapshot-card"><h3>Character Architecture</h3><p>Astraea Tenet anchors the story through a recognizable central character and a continuing narrative.</p></article><article class="snapshot-card"><h3>Serial Architecture</h3><p>Short-form episodes designed to sustain interest and build a cumulative story.</p></article></div></div></section>
+<section class="quote-section"><div class="container"><p class="quote">Technology changes what is possible. It does not change what makes a story meaningful.</p></div></section>
+<section><div class="container"><p class="section-kicker">Production Innovation</p><h2>Human Direction. Emerging Tools.</h2><p class="lead">The production employed AI-assisted visual generation and editorial workflows under human creative direction. A finished series requires more than generating individual images: the material must work as a coherent sequence, maintain continuity, support the narrative and reach a deliverable form.</p><div class="proof-grid"><article class="proof-card"><h3>Creative Direction</h3><p>Story, character and visual intent guide the production choices.</p></article><article class="proof-card"><h3>Visual Generation</h3><p>Prompt-driven workflows translate creative intent into generated visual material.</p></article><article class="proof-card"><h3>Editorial Assembly</h3><p>Selection, continuity and pacing turn separate elements into serialized storytelling.</p></article><article class="proof-card"><h3>Delivery</h3><p>Export troubleshooting and final assembly move the work from development to a released season.</p></article></div></div></section>
+<section><div class="container split"><div><p class="section-kicker">Vertical Cinematography</p><h2>Compose for the Screen It Lives On.</h2><p class="lead">The 9:16 frame offers its own cinematic grammar. Character proximity, vertical depth, eyelines and the placement of visual information become opportunities for directing the viewer’s attention.</p></div><div class="panel"><h3>Format Is a Creative Choice</h3><p>Mobile-first storytelling is not simply a smaller version of conventional cinema. The format invites a different approach to framing, rhythm, visual emphasis and the relationship between character and audience.</p></div></div></section>
+<section><div class="container"><p class="section-kicker">Signe in Practice</p><h2>The Audience Is Our Co-Creator.</h2><p class="lead">Goldwood’s creative philosophy asks us to write the human truth, direct its manifestation and trust the audience to discover it. Technology serves that relationship, not the other way around.</p><div class="signe-watch"><img src="https://www.goldwoodcinema.com/images/the-magnetar-poster.jpg" width="1080" height="1920" alt="Official THE MAGNETAR season one artwork" loading="lazy"><div class="panel"><h3>Watch. Interpret. Discover.</h3><p>Observe the official trailer before reading further. What do the images, the framing and the rhythm suggest about this world? What do you infer about Astraea Tenet that is not explicitly stated?</p><div class="button-group"><a class="btn btn-primary" href="https://youtu.be/t61-dy0xb2k" target="_blank" rel="noopener noreferrer">Watch the Trailer</a></div><details><summary>Consider the relationship between form and meaning</summary><p>Notice the difference between what the screen presents and what you infer from it. A character’s appearance, the space around them or the rhythm of a sequence may invite interpretations of authority, isolation or vulnerability. These are possibilities to explore, not a prescribed answer.</p><p>The filmmaker initiates the experience. The audience completes it.</p></details><p class="related"><a href="/#philosophy">Explore the Goldwood Philosophy</a></p></div></div></div></section>
+<section><div class="container split"><div><p class="section-kicker">Production Partnership</p><h2>From Creative Collaboration to Release.</h2><p class="lead">THE MAGNETAR is a Goldwood Cinema original, produced in collaboration with HeyRuby Studio. The first season is streaming on HeyRuby, bringing the property from creative development to an emerging entertainment platform.</p></div><div class="panel"><h3>Project Snapshot</h3><p>Creator &amp; Director: Johnny Olvera<br>Production: Goldwood Cinema<br>In collaboration with HeyRuby Studio<br>Genre: Science-fiction action<br>Season One: 30 episodes<br>Format: Native vertical, 9:16</p></div></div></section>
+<section><div class="container"><p class="section-kicker">Director's Note</p><h2>The Story Comes First.</h2><div class="note"><p>Technology changes what is possible. It does not change what makes a story meaningful.</p><p>THE MAGNETAR was an exploration of how emerging production technologies and unconventional entertainment formats could serve established principles of cinematic storytelling.</p><p>The objective was never to demonstrate what artificial intelligence could create. It was to explore what a filmmaker could create with artificial intelligence.</p><p>Our relationship with the audience remains the same: we provide the cinematic experience and invite them to discover its meaning.</p><div class="signature">Johnny Olvera<span>Creator / Director · Goldwood Cinema</span></div></div></div></section>
+<section><div class="container"><p class="section-kicker">What It Proved</p><h2>Innovation Is a Production Capability.</h2><div class="proof-grid"><article class="proof-card"><h3>Story Transcends Format</h3><p>Original genre storytelling can be developed for a native vertical release.</p></article><article class="proof-card"><h3>Adaptability Matters</h3><p>Creative leadership can operate across emerging tools and production workflows.</p></article><article class="proof-card"><h3>Continuity Is Essential</h3><p>A complete serialized property requires more than a collection of generated visuals.</p></article><article class="proof-card"><h3>Release Builds Credibility</h3><p>A streaming season gives collaborators a finished work to evaluate.</p></article></div></div></section>
+<div class="rule"></div><section class="cta"><p class="section-kicker">From Development to Delivery</p><h2>Two Formats. One Creative Standard.</h2><p>THE WARREN demonstrates ingenuity under constraint. THE MAGNETAR demonstrates ingenuity through innovation. Both reflect Goldwood Cinema’s commitment to creative vision and production discipline.</p><div class="button-group"><a class="btn btn-primary" href="https://heyruby.tv/series/the-magnetar" target="_blank" rel="noopener noreferrer">Watch THE MAGNETAR</a><a class="btn btn-secondary" href="/the-warren">Explore THE WARREN Case Study</a><a class="btn btn-secondary" href="/development">Development &amp; Packaging</a></div><p class="related"><a href="mailto:johnny@goldwoodcinema.com?subject=THE%20MAGNETAR%20%E2%80%94%20Industry%20Conversation">Start a conversation with Goldwood Cinema</a></p></section>
+</main><footer>© Goldwood Cinema · <a href="/">Home</a> · <a href="/#philosophy">Philosophy</a> · <a href="/privacy">Privacy</a> · THE MAGNETAR</footer></body></html>
