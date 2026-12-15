@@ -761,6 +761,22 @@ letter-spacing:1.2px;
   }
 }
 
+
+/* Case study refinements: preserve existing visual identity and intrinsic artwork proportions. */
+.hero-tagline{font-family:'Cinzel',serif;color:var(--gold2);font-size:clamp(1.15rem,2.3vw,1.8rem);margin-bottom:18px}
+.poster-wrap{width:100%;min-width:0}.poster{max-width:100%;height:auto;object-fit:contain}
+.hero-inner>*{min-width:0}
+.gallery-card{display:block;min-height:0;padding:30px}
+.gallery-card h3{font-family:'Cinzel',serif;font-size:1.18rem;color:var(--gold2);margin-bottom:14px}
+.gallery-card p{font-size:.95rem;letter-spacing:normal;text-transform:none;color:#d7cfc2}
+.signe-watch{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:45px;align-items:center;margin-top:35px}
+.signe-image{min-width:0}.signe-image img{width:100%;max-width:300px;height:auto;object-fit:contain;margin:auto;display:block;border:1px solid var(--line)}
+.signe-watch .button-group{margin-top:24px}.signe-watch details{margin-top:24px;border-block:1px solid var(--line);padding:14px 0}.signe-watch summary{cursor:pointer;color:var(--gold2);font-weight:700}.signe-watch details p{margin-top:12px;color:#d8d0c2}
+.related{margin-top:24px}.related a{text-decoration:underline;text-underline-offset:4px;color:var(--gold2)}.cta .button-group{justify-content:center}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
+@media(max-width:1000px){.hero-inner,.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.nav{padding:12px 18px;gap:8px}.nav-links{font-size:.65rem;gap:12px;letter-spacing:.08em}.hero h1{font-size:clamp(2.5rem,11vw,4rem);letter-spacing:.04em}.hero{min-height:auto;padding-top:155px}.hero-inner{gap:45px}.hero-subtitle{font-size:1.1rem}section{padding:70px 20px}.signe-watch{grid-template-columns:minmax(0,1fr)}.panel{padding:26px}.proof-card{min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
 
@@ -773,7 +789,8 @@ letter-spacing:1.2px;
 <div class="nav-links">
 <a href="/">Home</a>
 <a href="/development">Development</a>
-<a href="/the-warren">THE WARREN</a>
+<a href="/#philosophy">Philosophy</a>
+<a href="/the-magnetar">THE MAGNETAR</a>
 <a href="https://imdb.me/johnnyolvera" target="_blank">IMDb</a>
 </div>
 </nav>
@@ -790,9 +807,10 @@ letter-spacing:1.2px;
 <div class="eyebrow">A Goldwood Cinema Feature Film</div>
 
 <h1>THE<br>WARREN</h1>
+<p class="hero-tagline">Ingenuity Under Constraint.</p>
 
 <p class="hero-subtitle">
-A neo-noir detective mystery written and directed by Johnny Olvera, produced with extreme constraints, and released to streaming audiences.
+A neo-noir detective mystery written and directed by Johnny Olvera. Creative ambition, meticulous preparation and disciplined execution — realized in a completed feature film.
 </p>
 
 <div class="meta-line">
@@ -824,7 +842,7 @@ Nominee
 <h2>From Script To Screen</h2>
 
 <p class="lead">
-Most filmmakers can show a screenplay. Some can show a pitch deck. Few can show a completed feature film. THE WARREN was developed, produced, directed, edited, and delivered through Goldwood Cinema as proof that disciplined development and production execution can outperform budget limitations.
+THE WARREN demonstrates how rigorous preparation, creative leadership and production discipline can transform an ambitious creative vision into a completed, commercially distributed feature film. Developed, produced, directed, edited and delivered through Goldwood Cinema, it demonstrates a production methodology that prioritizes creative value at every scale.
 </p>
 
 <div class="stat-grid">
@@ -884,7 +902,7 @@ Shoot Days: 3
 <div class="snapshot-card">
 <h3>Technical</h3>
 <p>
-Canon 5D Mark IV RAW 4K<br>
+Canon EOS 5D Mark IV — 4K acquisition<br>
 Long-Take Visual Style<br>
 Independent Feature Production<br>
 Cinematic Constraint Strategy
@@ -909,7 +927,7 @@ Released to Streaming Audiences
 <div class="container">
 
 <p class="quote">
-“If Johnny made this for $3,200, what could he do with a real budget?”
+The measure of resourcefulness is not how little we spend, but how much creative value we make possible.
 </p>
 
 </div>
@@ -919,14 +937,14 @@ Released to Streaming Audiences
 <div class="container">
 
 <div class="section-kicker">The Trailer</div>
-<h2>Watch The Film’s Proof Of Scale</h2>
+<h2>Experience the Film’s Cinematic Language</h2>
 
 <p class="lead">
-The trailer gives producers and collaborators an immediate look at the tone, visual ambition, and finished execution behind THE WARREN.
+The official trailer offers an immediate look at the film’s tone, visual ambition and finished execution. It also invites an experience of Goldwood’s creative philosophy: meaning beyond what is seen.
 </p>
 
 <div class="video-wrap">
-<iframe src="https://www.youtube.com/embed/lr25jL8Ihcc" title="THE WARREN Trailer" allowfullscreen></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/lr25jL8Ihcc" title="THE WARREN Trailer" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
 </div>
 
 </div>
@@ -936,23 +954,37 @@ The trailer gives producers and collaborators an immediate look at the tone, vis
 <div class="container">
 
 <div class="section-kicker">Behind The Film</div>
-<h2>Designed To Look Larger Than Its Budget</h2>
+<h2>Designed for Cinematic Value</h2>
 
 <p class="lead">
-THE WARREN was built through disciplined location strategy, aggressive preparation, and a visual approach designed to create scale without relying on scale.
+THE WARREN was built through disciplined location strategy, extensive preparation and a visual approach that treats production design, performance and editorial intention as parts of the same creative process. These principles remain relevant as the resources available to a production increase.
 </p>
 
 <div class="gallery">
-<div class="gallery-card"><p>Location-Driven Production</p></div>
-<div class="gallery-card"><p>Long-Take Visual Design</p></div>
-<div class="gallery-card"><p>Noir Atmosphere</p></div>
-<div class="gallery-card"><p>Practical Execution</p></div>
-<div class="gallery-card"><p>Lean Production Strategy</p></div>
-<div class="gallery-card"><p>Finished Feature Delivery</p></div>
+<article class="gallery-card"><h3>Location-Driven Production</h3><p>More than 30 locations in three shooting days demonstrate the importance of developing the story, location strategy and schedule as a unified plan.</p></article>
+<article class="gallery-card"><h3>Long-Take Visual Design</h3><p>Sustained shots make blocking, performance and camera movement integral to the storytelling. The visual approach must be considered before the camera rolls.</p></article>
+<article class="gallery-card"><h3>Noir Atmosphere</h3><p>Genre is a visual and emotional language. Composition, light, shadow and atmosphere can create tension without requiring additional exposition.</p></article>
+<article class="gallery-card"><h3>Practical Execution</h3><p>Creative decisions must be achievable in the production environment. Preparation aligns artistic intent with locations, available resources and the needs of each scene.</p></article>
+<article class="gallery-card"><h3>Production Strategy</h3><p>Considering logistics during development helps protect the time and attention available for performance, coverage and the essential dramatic moments.</p></article>
+<article class="gallery-card"><h3>Finished Feature Delivery</h3><p>Editorial and delivery requirements are part of the creative process, not an afterthought. The completed 74-minute feature reached streaming audiences.</p></article>
 </div>
 
 </div>
 </section>
+
+<section id="signe" aria-labelledby="signe-title">
+<div class="container">
+<div class="section-kicker">Signe in Practice</div>
+<h2 id="signe-title">The Audience Is Our Co-Creator.</h2>
+<p class="lead">Goldwood's creative philosophy asks us to write the human truth, direct its manifestation and trust the audience to discover it. Neo-noir offers a particularly rich language for that relationship: what the frame reveals, what it conceals and what the viewer brings to the experience.</p>
+<div class="signe-watch">
+<div class="signe-image"><img src="https://www.goldwoodcinema.com/images/the-warren-poster.png" alt="THE WARREN official feature film poster" loading="lazy"></div>
+<div class="panel"><h3>Watch. Interpret. Discover.</h3>
+<p>Watch the official trailer before reading further. Consider how framing, sustained observation, performance and atmosphere shape your impressions. What do you sense beyond the information the images explicitly provide?</p>
+<div class="button-group"><a class="btn btn-primary" href="https://youtu.be/lr25jL8Ihcc" target="_blank" rel="noopener noreferrer">Watch the Trailer</a></div>
+<details><summary>Explore the relationship between form and meaning</summary><p>What is visible is not necessarily the full meaning of a moment. Distance may suggest isolation, a prolonged observation may invite uncertainty, and shadows may create a sense of concealment. These are possible readings, not a prescribed interpretation of the film.</p><p>The filmmaker initiates the experience. The audience completes it.</p></details>
+<p class="related"><a href="/#philosophy">Explore the Goldwood Philosophy</a></p>
+</div></div></div></section>
 
 <section>
 <div class="container">
@@ -970,7 +1002,7 @@ The answer was not money. It was preparation. Every production decision had to b
 </p>
 
 <p>
-That discipline is now central to how Goldwood Cinema approaches development. The goal is not simply to create material. The goal is to create material that can survive production.
+That discipline is now central to how Goldwood Cinema approaches development. The goal is not simply to create material. It is to create stories that can move from the page to the screen with their artistic intention intact, regardless of the scale of the production.
 </p>
 
 <div class="signature">
@@ -991,8 +1023,8 @@ Johnny Olvera
 <div class="proof-grid">
 
 <div class="proof-card">
-<h3>Story Beats Budget</h3>
-<p>Strong narrative design remains the most valuable production asset.</p>
+<h3>Story Guides Resources</h3>
+<p>Strong narrative design helps determine where production resources will create the greatest creative value.</p>
 </div>
 
 <div class="proof-card">
@@ -1042,15 +1074,18 @@ Thinking becomes development. Development becomes production. Production becomes
 <section class="cta">
 
 <div class="section-kicker">From Development To Delivery</div>
-<h2>The Process Is The Product</h2>
+<h2>Two Formats. One Creative Standard.</h2>
 
 <p>
-THE WARREN demonstrates the same process that powers Goldwood Cinema's development work: ideas become outlines, outlines become scripts, scripts become productions, and productions become finished films.
+THE WARREN demonstrates ingenuity under constraint. THE MAGNETAR demonstrates ingenuity through innovation. Both reflect Goldwood Cinema's commitment to creative vision, production discipline and the audience as our co-creator.
 </p>
 
-<a href="/development" class="btn btn-primary">
-Explore Development & Packaging Services
-</a>
+<div class="button-group">
+<a href="https://tubitv.com/movies/100047968/the-warren" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Watch THE WARREN</a>
+<a href="/the-magnetar" class="btn btn-secondary">Explore THE MAGNETAR Case Study</a>
+<a href="/development" class="btn btn-secondary">Development &amp; Packaging</a>
+</div>
+<p class="related"><a href="mailto:johnny@goldwoodcinema.com?subject=THE%20WARREN%20%E2%80%94%20Industry%20Conversation">Start a conversation with Goldwood Cinema</a></p>
 
 </section>
 
